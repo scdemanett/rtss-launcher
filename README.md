@@ -100,5 +100,9 @@ scripts\Steam.ps1             finds Steam games and edits their launch options
 src\RTSSLauncher.cs           launcher source (C# 5, compiled on install)
 ```
 
+## Support the project
+
+RTSS Launcher is free and open source. If it's useful to you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/scdemanett) or [Ko-fi](https://ko-fi.com/multimediality).
+
 ## License
 [MIT](LICENSE)
